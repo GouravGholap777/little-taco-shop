@@ -6,7 +6,7 @@
 
 👋 Hey there! Thanks for stopping by. Pull up a chair and check out my taco shop website!
 
-## 👉 [**Visit the Shop**](https://<your-username>.github.io/little-taco-shop/) 👈
+## 👉 [**Visit the Shop**](https://GouravGholap777.github.io/little-taco-shop/) 👈
 
 </div>
 
@@ -16,10 +16,10 @@
 
 | Where to go | What you'll find |
 |-------------|------------------|
-| 🏠 [Home](https://<your-username>.github.io/little-taco-shop/) | Our story and taco trivia |
-| 📋 [Menu](https://<your-username>.github.io/little-taco-shop/#menu) | Crunchy and soft tacos |
-| 🕒 [Hours](https://<your-username>.github.io/little-taco-shop/hours.html) | When to drop in |
-| 📬 [Contact](https://<your-username>.github.io/little-taco-shop/contact.html) | Say hello |
+| 🏠 [Home](https://GouravGholap777.github.io/little-taco-shop/) | Our story and taco trivia |
+| 📋 [Menu](https://GouravGholap777.github.io/little-taco-shop/#menu) | Crunchy and soft tacos |
+| 🕒 [Hours](https://GouravGholap777.github.io/little-taco-shop/hours.html) | When to drop in |
+| 📬 [Contact](https://GouravGholap777.github.io/little-taco-shop/contact.html) | Say hello |
 
 ## 🌮 Sneak Peek at the Menu
 
@@ -46,7 +46,7 @@
 ## 💻 Run It on Your Computer
 
 ```bash
-git clone https://github.com/<your-username>/little-taco-shop.git
+git clone https://github.com/GouravGholap777/little-taco-shop.git
 ```
 
 Then open `index.html` in your browser. 🎉
